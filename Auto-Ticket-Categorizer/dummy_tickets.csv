@@ -1,0 +1,61 @@
+ticket,department
+Invoice not received for my subscription,BILLING
+Payment failed while renewing my plan,BILLING
+I was charged twice for the same invoice,BILLING
+Refund has not been credited to my account,BILLING
+The amount charged on my invoice is incorrect,BILLING
+My subscription payment is still pending,BILLING
+I need a copy of my latest invoice,BILLING
+Why was I charged an extra fee?,BILLING
+My credit card payment was declined,BILLING
+Please help me update my billing information,BILLING
+The refund amount is incorrect,BILLING
+I want to change my subscription plan,BILLING
+My monthly bill is higher than expected,BILLING
+Payment was deducted but the order is not confirmed,BILLING
+Can you explain this charge on my account?,BILLING
+API returns a 500 error when I send a request,TECHNICAL
+The application crashes when I try to login,TECHNICAL
+Website is not loading on my browser,TECHNICAL
+Server connection keeps timing out,TECHNICAL
+Database connection failed unexpectedly,TECHNICAL
+I cannot reset my password because of an error,TECHNICAL
+The mobile app freezes after opening,TECHNICAL
+Login page shows an internal server error,TECHNICAL
+The API response is very slow,TECHNICAL
+File upload is failing with an error,TECHNICAL
+The dashboard is showing a blank screen,TECHNICAL
+Application stopped working after the update,TECHNICAL
+I am getting a 404 error on the website,TECHNICAL
+The system is unable to connect to the server,TECHNICAL
+Notifications are not working in the application,TECHNICAL
+I need my latest salary slip,HR
+How can I apply for leave?,HR
+My attendance record is incorrect,HR
+My leave balance is showing the wrong number,HR
+I want to update my employee information,HR
+How can I download my employment certificate?,HR
+I have a question about employee benefits,HR
+Please explain the company leave policy,HR
+My salary credit is missing this month,HR
+How can I update my emergency contact details?,HR
+I need information about the recruitment process,HR
+Where can I find the employee handbook?,HR
+I want to know my remaining vacation days,HR
+How do I submit an attendance correction?,HR
+Please help me with my payroll details,HR
+How can I contact customer support?,GENERAL
+Where can I find the product user guide?,GENERAL
+I need more information about your services,GENERAL
+How do I update my profile details?,GENERAL
+Where can I find the documentation?,GENERAL
+What are the available features?,GENERAL
+Can you tell me more about the company?,GENERAL
+Where can I find the frequently asked questions?,GENERAL
+How can I change my account language?,GENERAL
+I would like to know more about your product,GENERAL
+Where can I find the contact information?,GENERAL
+Can you provide general information about the service?,GENERAL
+How do I get started with the platform?,GENERAL
+Where can I find the terms and conditions?,GENERAL
+I need help understanding the available services,GENERAL
